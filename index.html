@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive 3D Earth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="hud">
+        <div class="hud-row"><span>NODES ONLINE</span><span id="hud-nodes">0</span></div>
+        <div class="hud-row"><span>THREATS DETECTED</span><span id="hud-threats">0</span></div>
+        <div class="hud-row"><span>NETWORK STATUS</span><span id="hud-status" class="status-secure">SECURE</span></div>
+        <div class="hud-row"><span>UPTIME</span><span id="hud-uptime">00:00:00</span></div>
+    </div>
+
+    <div id="stat-row-left">
+        <div class="stat-card">
+            <div class="stat-label">Critical</div>
+            <div class="stat-value" id="stat-critical">0</div>
+            <span class="badge badge-critical">CRITICAL</span>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">High</div>
+            <div class="stat-value" id="stat-high">0</div>
+            <span class="badge badge-high">HIGH</span>
+        </div>
+    </div>
+
+    <div id="stat-row-right">
+        <div class="stat-card">
+            <div class="stat-label">Total Scan</div>
+            <div class="stat-value" id="stat-total">0</div>
+            <span class="badge badge-total">SCAN</span>
+        </div>
+        <div class="stat-card">
+            <div class="stat-label">Clean</div>
+            <div class="stat-value" id="stat-clean">0</div>
+            <span class="badge badge-clean">CLEAN</span>
+        </div>
+    </div>
+
+    <div id="tooltip"></div>
+
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "https://unpkg.com/three@0.160.0/build/three.module.js",
+          "three/examples/jsm/controls/OrbitControls.js": "https://unpkg.com/three@0.160.0/examples/jsm/controls/OrbitControls.js"
+        }
+      }
+    </script>
+    <script type="module" src="main.js"></script>
+</body>
+</html>
